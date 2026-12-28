@@ -2,78 +2,122 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday Karen!</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise ♡</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<style>
+* {
+    box-sizing: border-box;
+}
 
-        body {
-            margin: 0;
-            font-family: Georgia, serif;
-            background: #fff0f5;
-            color: #8b4563;
-            text-align: center;
-        }
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #fff0f5;
+    color: #98516e;
+    text-align: center;
+}
 
-        .container {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: 30px 20px;
-        }
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
 
-        .card {
-            background: #fffafd;
-            padding: 30px 20px;
-            border-radius: 25px;
-            max-width: 400px;
-            width: 100%;
-            box-shadow: 0 8px 25px #e9b6ca;
-        }
+.card {
+    background: #fffafd;
+    padding: 35px 25px;
+    border-radius: 25px;
+    max-width: 380px;
+    width: 100%;
+    box-shadow: 0 8px 25px #e9b6ca;
+}
 
-        h1 {
-            color: #d46a91;
-            font-size: 30px;
-        }
+h1 {
+    color: #d46a91;
+}
 
-        p {
-            line-height: 1.7;
-        }
+p {
+    line-height: 1.7;
+}
 
-        img {
-            width: 100%;
-            max-width: 280px;
-            border: 8px solid white;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px #e5b3c5;
-            margin: 15px 0;
-        }
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e8b1c7;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 18px;
+    margin: 15px 0;
+}
 
-        .heart {
-            font-size: 28px;
-        }
-    </style>
+button {
+    background: #e88eae;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#birthday {
+    display: none;
+}
+
+img {
+    width: 100%;
+    max-width: 280px;
+    border: 8px solid white;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+</style>
 </head>
 
 <body>
-    <div class="container">
-        <div class="card">
-            <div class="heart">🎀 ♡ 🎀</div>
 
-            <h1>Happy Birthday, Karen!</h1>
+<div class="container">
+    <div class="card" id="login">
+        <div style="font-size:35px;">🎀 ♡ 🎀</div>
+        <h1>A Little Surprise!</h1>
+        <p>Someone has prepared something special for you.</p>
+        <p>But first, you have to enter the secret password ♡</p>
 
-            <p>Selamat datang di kejutan kecil untukmu!</p>
+        <input type="password" id="password"
+        placeholder="Enter the password">
 
-            <img src="IMG_5333.jpeg" alt="Foto kenangan kita">
-
-            <p>A little memory with you ♡</p>
-        </div>
+        <br>
+        <button onclick="checkPassword()">Open my gift ♡</button>
+        <p id="error" style="color:#d46a91;"></p>
     </div>
+
+    <div class="card" id="birthday">
+        <div style="font-size:35px;">🎀 ♡ 🎀</div>
+        <h1>Happy Birthday, Karen!</h1>
+        <p>Selamat datang di kejutan kecil untukmu!</p>
+        <img src="IMG_5333.jpeg" alt="Foto kenangan kita">
+        <p>A little memory with you ♡</p>
+    </div>
+</div>
+
+<script>
+function checkPassword() {
+    const password = document.getElementById("password").value;
+
+    if (password === "281209") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("birthday").style.display = "block";
+    } else {
+        document.getElementById("error").textContent =
+        "Password-nya belum tepat, coba lagi yaa ♡";
+    }
+}
+</script>
+
 </body>
 </html>
+
