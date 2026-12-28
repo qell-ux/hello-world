@@ -5,11 +5,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Happy Birthday Karen!</title>
-</head>
-<body>
-    <h1>Happy Birthday, Karen! ♡</h1>
-    <p>Selamat datang di kejutan kecil untukmu!</p>
 
-    <img src="IMG_5333.jpeg" alt="Foto kenangan" width="250">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background: #fff0f5;
+            color: #8b4563;
+            text-align: center;
+        }
+
+        .container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+        }
+
+        .card {
+            background: #fffafd;
+            padding: 30px 20px;
+            border-radius: 25px;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 8px 25px #e9b6ca;
+        }
+
+        h1 {
+            color: #d46a91;
+            font-size: 30px;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+
+        img {
+            width: 100%;
+            max-width: 280px;
+            border: 8px solid white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #e5b3c5;
+            margin: 15px 0;
+        }
+
+        .heart {
+            font-size: 28px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="heart">🎀 ♡ 🎀</div>
+
+            <h1>Happy Birthday, Karen!</h1>
+
+            <p>Selamat datang di kejutan kecil untukmu!</p>
+
+            <img src="IMG_5333.jpeg" alt="Foto kenangan kita">
+
+            <p>A little memory with you ♡</p>
+        </div>
+    </div>
 </body>
 </html>
