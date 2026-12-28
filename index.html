@@ -1,11 +1,9 @@
 
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Happy Birthday Karen! ♡</title>
 
 <style>
@@ -39,13 +37,8 @@ body {
     box-shadow: 0 8px 25px #d9cce7;
 }
 
-h1 {
-    color: #d879a1;
-}
-
-h2 {
-    color: #83b9dc;
-}
+h1 { color: #d879a1; }
+h2 { color: #83b9dc; }
 
 p {
     line-height: 1.8;
@@ -85,7 +78,7 @@ img {
     margin: 15px 0;
 }
 
-#birthday {
+#birthday, #ending {
     display: none;
 }
 
@@ -110,6 +103,21 @@ img {
     font-weight: bold;
     margin-top: 20px;
 }
+
+.heart {
+    position: fixed;
+    top: -30px;
+    animation: fall 5s linear forwards;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
 </style>
 </head>
 
@@ -117,20 +125,16 @@ img {
 
 <div class="container">
 
-<!-- HALAMAN PASSWORD -->
+<!-- PASSWORD -->
 <div class="card" id="login">
 
     <div style="font-size:35px;">🎀 🩵 🎀</div>
 
     <h1>A Little Surprise!</h1>
 
-    <p>
-        Someone has prepared something special for you.
-    </p>
+    <p>Someone has prepared something special for you.</p>
 
-    <p>
-        But first, enter the secret password ♡
-    </p>
+    <p>But first, enter the secret password ♡</p>
 
     <input
         type="password"
@@ -147,7 +151,7 @@ img {
 </div>
 
 
-<!-- HALAMAN ULANG TAHUN -->
+<!-- BIRTHDAY PAGE -->
 <div class="card" id="birthday">
 
     <div style="font-size:35px;">🎀 🩵 🎀</div>
@@ -157,6 +161,7 @@ img {
     <h2>Sweet Seventeen!</h2>
 
     <p>
+        Selamat Ulang Tahun ke-17, Karen! ♡
         Akhirnya sampai juga di usia 17 tahun!
         Semoga di umur yang baru ini, selalu ada
         banyak alasan untuk tersenyum.
@@ -173,10 +178,7 @@ img {
         ulang tahunmu.
     </p>
 
-    <img
-        src="IMG_5333.jpeg"
-        alt="Foto kenangan kita"
-    >
+    <img src="IMG_5333.jpeg" alt="Foto kenangan kita">
 
     <p>A little memory with you ♡</p>
 
@@ -193,7 +195,7 @@ img {
     <p>With love, ♡</p>
 
 
-    <!-- PILIHAN KUE -->
+    <!-- CAKE SELECTION -->
     <div style="margin-top:35px;">
 
         <h2>One more thing... 🎂</h2>
@@ -229,6 +231,40 @@ img {
 
         <p id="cakeMessage"></p>
 
+        <button
+            id="lastButton"
+            onclick="showEnding()"
+            style="display:none;">
+            One last thing ♡
+        </button>
+
+    </div>
+
+
+    <!-- ENDING PAGE -->
+    <div id="ending">
+
+        <div style="font-size:40px;">🎀 🩵 🎀</div>
+
+        <h2>That's all for you!</h2>
+
+        <p>
+            I hope your 17th chapter will be filled
+            with beautiful memories, unexpected happiness,
+            and lovely little moments.
+        </p>
+
+        <p>
+            Wherever life takes you,
+            I hope you always find reasons to smile.
+        </p>
+
+        <h2>Happy Sweet Seventeen, Karen! ♡</h2>
+
+        <p>Made with love, just for you.</p>
+
+        <p>♡ ♡ ♡</p>
+
     </div>
 
 </div>
@@ -248,6 +284,8 @@ function checkPassword() {
 
         document.getElementById("birthday").style.display = "block";
 
+        startHearts();
+
     } else {
 
         document.getElementById("error").textContent =
@@ -263,9 +301,52 @@ function chooseCake(cake) {
         "YAY! " + cake +
         " is yours! Sending you a virtual birthday cake ♡ 🎂";
 
+    document.getElementById("lastButton").style.display =
+        "inline-block";
+
+}
+
+
+function showEnding() {
+
+    document.getElementById("ending").style.display = "block";
+
+    document.getElementById("lastButton").style.display = "none";
+
+    document.getElementById("ending").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+function startHearts() {
+
+    setInterval(function() {
+
+        const heart = document.createElement("div");
+
+        heart.className = "heart";
+        heart.textContent = ["♡", "🎀", "🩵", "✨"][
+            Math.floor(Math.random() * 4)
+        ];
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = "20px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(function() {
+            heart.remove();
+        }, 5000);
+
+    }, 700);
+
 }
 
 </script>
 
 </body>
 </html>
+
+
