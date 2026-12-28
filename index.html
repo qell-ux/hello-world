@@ -1,10 +1,12 @@
 
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little Surprise ♡</title>
+
+<title>Happy Birthday Karen! ♡</title>
 
 <style>
 * {
@@ -14,8 +16,8 @@
 body {
     margin: 0;
     font-family: Georgia, serif;
-    background: #fff0f5;
-    color: #98516e;
+    background: linear-gradient(135deg, #fff0f5, #e5f5ff);
+    color: #80536e;
     text-align: center;
 }
 
@@ -24,56 +26,89 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    padding: 25px 15px;
 }
 
 .card {
     background: #fffafd;
-    padding: 35px 25px;
+    padding: 30px 22px;
+    border: 2px solid #f6d9e8;
     border-radius: 25px;
-    max-width: 380px;
+    max-width: 420px;
     width: 100%;
-    box-shadow: 0 8px 25px #e9b6ca;
+    box-shadow: 0 8px 25px #d9cce7;
 }
 
 h1 {
-    color: #d46a91;
+    color: #d879a1;
+}
+
+h2 {
+    color: #83b9dc;
 }
 
 p {
-    line-height: 1.7;
+    line-height: 1.8;
 }
 
 input {
     width: 100%;
     padding: 13px;
-    border: 1px solid #e8b1c7;
-    border-radius: 12px;
+    border: 1px solid #b9dff3;
+    border-radius: 15px;
     text-align: center;
-    font-size: 18px;
+    font-size: 17px;
     margin: 15px 0;
 }
 
 button {
-    background: #e88eae;
+    background: linear-gradient(135deg, #f3a9c5, #9ed8f5);
     color: white;
     border: none;
-    padding: 13px 25px;
-    border-radius: 20px;
-    font-size: 16px;
+    padding: 13px 18px;
+    border-radius: 18px;
+    font-size: 14px;
     cursor: pointer;
+    margin: 5px;
 }
 
-#birthday {
-    display: none;
+button:active {
+    transform: scale(0.96);
 }
 
 img {
     width: 100%;
     max-width: 280px;
     border: 8px solid white;
-    border-radius: 12px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #d9cce7;
     margin: 15px 0;
+}
+
+#birthday {
+    display: none;
+}
+
+.cake {
+    display: inline-block;
+    background: #f5f0ff;
+    border: 2px solid #d9c9ed;
+    border-radius: 18px;
+    padding: 15px 8px;
+    margin: 5px;
+    width: 90%;
+    max-width: 160px;
+    vertical-align: top;
+}
+
+.cake span {
+    font-size: 40px;
+}
+
+#cakeMessage {
+    color: #d879a1;
+    font-weight: bold;
+    margin-top: 20px;
 }
 </style>
 </head>
@@ -81,70 +116,156 @@ img {
 <body>
 
 <div class="container">
-    <div class="card" id="login">
-        <div style="font-size:35px;">🎀 ♡ 🎀</div>
-        <h1>A Little Surprise!</h1>
-        <p>Someone has prepared something special for you.</p>
-        <p>But first, you have to enter the secret password ♡</p>
 
-        <input type="password" id="password"
-        placeholder="Enter the password">
+<!-- HALAMAN PASSWORD -->
+<div class="card" id="login">
 
-        <br>
-        <button onclick="checkPassword()">Open my gift ♡</button>
-        <p id="error" style="color:#d46a91;"></p>
+    <div style="font-size:35px;">🎀 🩵 🎀</div>
+
+    <h1>A Little Surprise!</h1>
+
+    <p>
+        Someone has prepared something special for you.
+    </p>
+
+    <p>
+        But first, enter the secret password ♡
+    </p>
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Enter the password"
+    >
+
+    <button onclick="checkPassword()">
+        Open my gift ♡
+    </button>
+
+    <p id="error"></p>
+
+</div>
+
+
+<!-- HALAMAN ULANG TAHUN -->
+<div class="card" id="birthday">
+
+    <div style="font-size:35px;">🎀 🩵 🎀</div>
+
+    <h1>Happy Birthday, Karen! ♡</h1>
+
+    <h2>Sweet Seventeen!</h2>
+
+    <p>
+        Akhirnya sampai juga di usia 17 tahun!
+        Semoga di umur yang baru ini, selalu ada
+        banyak alasan untuk tersenyum.
+        Semoga semua hal baik datang menghampirimu,
+        segala urusan dimudahkan, dan apa pun yang
+        sedang kamu usahakan bisa menemukan jalannya.
+    </p>
+
+    <p>
+        Maaf yaa, kali ini aku belum bisa hadir
+        langsung untuk merayakan hari spesialmu.
+        Tapi, aku harap kejutan kecil ini bisa
+        menjadi salah satu hal manis di hari
+        ulang tahunmu.
+    </p>
+
+    <img
+        src="IMG_5333.jpeg"
+        alt="Foto kenangan kita"
+    >
+
+    <p>A little memory with you ♡</p>
+
+    <p>
+        Terima kasih sudah menjadi bagian dari
+        cerita dan kenangan yang menyenangkan.
+    </p>
+
+    <p>
+        Sekali lagi, selamat bertambah usia.
+        Jangan lupa bahagia hari ini dan seterusnya!
+    </p>
+
+    <p>With love, ♡</p>
+
+
+    <!-- PILIHAN KUE -->
+    <div style="margin-top:35px;">
+
+        <h2>One more thing... 🎂</h2>
+
+        <p>
+            You deserve a little birthday cake!
+            Choose your favorite ♡
+        </p>
+
+        <div class="cake">
+            <span>🍰</span>
+            <p>Blueberry Cake 🫐</p>
+            <button onclick="chooseCake('Blueberry Cake 🫐')">
+                Choose me!
+            </button>
+        </div>
+
+        <div class="cake">
+            <span>🎂</span>
+            <p>Baby Blue Cake 🩵</p>
+            <button onclick="chooseCake('Baby Blue Cake 🩵')">
+                Choose me!
+            </button>
+        </div>
+
+        <div class="cake">
+            <span>🧁</span>
+            <p>Pastel Cake 🎀</p>
+            <button onclick="chooseCake('Pastel Cake 🎀')">
+                Choose me!
+            </button>
+        </div>
+
+        <p id="cakeMessage"></p>
+
     </div>
 
-    <div class="card" id="birthday">
-        <div style="font-size:35px;">🎀 ♡ 🎀</div>
-        <h1>Happy Birthday, Karen!</h1>
-        <p>
-Selamat Ulang Tahun ke-17, Karen! ♡
-</p>
+</div>
+</div>
 
-<p>
-Akhirnya sampai juga di usia 17 tahun!
-Semoga di umur yang baru ini, selalu ada banyak alasan untuk tersenyum.
-Semoga semua hal baik datang menghampirimu, segala urusan dimudahkan,
-dan apa pun yang sedang kamu usahakan bisa menemukan jalannya.
-</p>
-
-<p>
-Maaf yaa, kali ini aku belum bisa hadir langsung untuk merayakan
-hari spesialmu. Tapi, aku harap kejutan kecil ini bisa menjadi
-salah satu hal manis di hari ulang tahunmu.
-</p>
-
-<img src="IMG_5333.jpeg" alt="Foto kenangan kita">
-
-<p>A little memory with you ♡</p>
-
-<p>
-Terima kasih sudah menjadi bagian dari cerita dan kenangan
-yang menyenangkan.
-</p>
-
-<p>
-Sekali lagi, selamat bertambah usia.
-Jangan lupa bahagia hari ini dan seterusnya!
-</p>
-
-<p>With love, ♡</p>
 
 <script>
+
 function checkPassword() {
-    const password = document.getElementById("password").value;
+
+    const password =
+        document.getElementById("password").value;
 
     if (password === "281209") {
+
         document.getElementById("login").style.display = "none";
+
         document.getElementById("birthday").style.display = "block";
+
     } else {
+
         document.getElementById("error").textContent =
-        "Password-nya belum tepat, coba lagi yaa ♡";
+            "Oops! Password-nya belum tepat ♡";
+
     }
 }
+
+
+function chooseCake(cake) {
+
+    document.getElementById("cakeMessage").textContent =
+        "YAY! " + cake +
+        " is yours! Sending you a virtual birthday cake ♡ 🎂";
+
+}
+
 </script>
 
 </body>
 </html>
-
